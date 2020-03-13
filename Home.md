@@ -1,4 +1,14 @@
-Welcome to the weekly-nerd-1920 wiki!
+# Welkom! 
+
+### Colleges en bedrijfsbezoeken
+- [01. College van Hidde de Vries](https://github.com/ManoukK/weekly-nerd-1920/wiki/01.-College-van-Hidde-de-Vries)
+- [02. Workshop bij Funda](https://github.com/ManoukK/weekly-nerd-1920/wiki/02.-Workshop-bij-Funda)
+- [03. College van Sanne 't Hooft](https://github.com/ManoukK/weekly-nerd-1920/wiki/03.-College-van-Sanne-'t-Hooft)
+
+### Artikelen 
+- [A.]()
+- [B.]()
+- [C.]()
 
 Artikelen die ik wil lezen: 
 - https://alistapart.com/article/dao/ (the fluidity of the web) 
