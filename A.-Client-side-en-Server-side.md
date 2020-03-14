@@ -1,13 +1,17 @@
 waar wil ik het over hebben?
 - waarom dit onderwerp?
 
+#### client side
 - wat is client side?
-- wat zijn de voor en nadelen ervan?
 - wanneer gebruik je dit?
+- wat zijn de voor en nadelen ervan?
 
+
+#### server side
 - wat is sever side?
-- wat zijn de voor en nadelen ervan?
 - wanneer gebruik je dit?
+- wat zijn de voor en nadelen ervan?
+
 
 - bronnenlijst 
 
