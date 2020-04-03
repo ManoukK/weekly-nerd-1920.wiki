@@ -27,3 +27,6 @@ waar wil ik het over hebben?
 ### Wat heb ik echt gebruikt 
 - https://www.c-sharpcorner.com/UploadFile/2072a9/client-side-vs-server-side-programming-languages/
 - https://nl.wikipedia.org/wiki/HTML-scripting
+- https://nl.wikipedia.org/wiki/Server-side_scripting
+- https://www.webfwd.co.uk/blog/the-pros-and-cons-of-server-side-scripting/
+- https://dev.to/stereobooster/server-side-rendering-or-ssr-what-is-it-for-and-when-to-use-it-2cpg
