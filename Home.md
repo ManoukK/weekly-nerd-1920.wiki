@@ -7,7 +7,7 @@
 
 ### Artikelen 
 - [A.]()
-- [B.]()
+- [B. 3D perspectief in css](https://github.com/ManoukK/weekly-nerd-1920/wiki/B.-3D-perspectief-in-css)
 - [C.]()
 
 Artikelen die ik wil lezen: 
