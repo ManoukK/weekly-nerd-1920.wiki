@@ -1,4 +1,5 @@
 > tutorial: https://3dtransforms.desandro.com/cube
+> Mijn 3D kubus: https://codepen.io/manoukk/pen/qBdzXzO
 
 ### 1. de basis setup
 Allereerst maak je in html en css de basis. In html heb ik 6 div's aangemaakt met een naam erin zodat je later weet welke kant het is. Je hoeft geen div’s te gebruiken alleen voor dit voorbeeld vond ik het wel handig. 
