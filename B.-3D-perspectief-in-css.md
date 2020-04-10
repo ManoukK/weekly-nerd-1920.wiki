@@ -116,7 +116,6 @@ Let wel op dat je bij de boven en onderkant de x as gebruikt.
   transform: rotateX(-90deg);
 }
 ```
-(screenshot 3)
 
 Nu ziet de kubus er zo uit. In principe moet je de zijkanten niet kunnen zien. Voor de linker en rechterkant los je dat op door de width en height bij de class omgeving op 10em te zetten. Deze waardes moeten namelijk staan aan de width en height bij de class kubusKant.
 
