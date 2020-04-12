@@ -17,6 +17,8 @@ Html, css en javascript zijn talen die veel gebruikt worden voor client side web
 
 Ik vond dit schema van dit medium artikel. Hierin zie je duidelijk welke stappen er worden ondernomen als iemand op een client side website komt.
 
+![1_jtN-us9XXvKkSJImzhzMiA](https://user-images.githubusercontent.com/45541885/79070255-e7144e00-7cd4-11ea-97dd-5827e6f8375c.png)
+
 https://miro.medium.com/max/1680/1*jtN-us9XXvKkSJImzhzMiA.png
 
 ## Wanneer gebruik je client side?
