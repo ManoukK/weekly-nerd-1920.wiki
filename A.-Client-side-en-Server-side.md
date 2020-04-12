@@ -22,16 +22,16 @@ Wanneer gebruik je dan wel client side? Als jij een statische website maakt zond
 
 ## Wat zijn de voor en nadelen ervan?
 ### Voordelen
-Client site is over het algemeen sneller dan server side. Dit komt omdat javascript word gerunt op het device van de gebruiker. Bij server side moet de gebruiker wachten op een reactie van de server en moet dat ook weer laden in de browser. 
+1. Client site is over het algemeen sneller dan server side. Dit komt omdat javascript word gerunt op het device van de gebruiker. Bij server side moet de gebruiker wachten op een reactie van de server en moet dat ook weer laden in de browser. 
 
-Om jouw website sneller te laten voelen kan je gebruik maken van lazy loading. Dit zorgt ervoor dat afbeeldingen en videos (of andere content) pas worden geladen als de gebruiker naar dat stukje content scrolled. Deze techniek zorgt ervoor dat jouw website lichter wordt en de gebruiker merkt er niet snel iets van omdat diegene de meeste plaatjes en videos misschien niet eens ziet die op jouw website staan. Lazy loading kan je toepassing in html en vanilla javascript. In dit artikel legt de schrijver uit hoe je dat kan toepassen: https://developers.google.com/web/fundamentals/performance/lazy-loading-guidance/images-and-video
+2. Om jouw website sneller te laten voelen kan je gebruik maken van lazy loading. Dit zorgt ervoor dat afbeeldingen en videos (of andere content) pas worden geladen als de gebruiker naar dat stukje content scrolled. Deze techniek zorgt ervoor dat jouw website lichter wordt en de gebruiker merkt er niet snel iets van omdat diegene de meeste plaatjes en videos misschien niet eens ziet die op jouw website staan. Lazy loading kan je toepassing in html en vanilla javascript. In dit artikel legt de schrijver uit hoe je dat kan toepassen: https://developers.google.com/web/fundamentals/performance/lazy-loading-guidance/images-and-video
 
 ### Nadelen
-Een nadeel aan client side is dat het niet optimaal is voor SEO van google. Vooral niet als jouw website veel javascript content bevat. Dit zit verstopt in javascript waar de SEO bot niet snel bij kan. Als jij alle content in een html bestand zit (gecodeerd zoals progressive enhancement) dan is SEO geen probleem waardoor het weer een voordeel kan zijn. 
+1. Een nadeel aan client side is dat het niet optimaal is voor SEO van google. Vooral niet als jouw website veel javascript content bevat. Dit zit verstopt in javascript waar de SEO bot niet snel bij kan. Als jij alle content in een html bestand zit (gecodeerd zoals progressive enhancement) dan is SEO geen probleem waardoor het weer een voordeel kan zijn. 
 
-Het is moeilijk te voorspellen hoe de gebruiker uiteindelijk jouw website te zien krijgt en dan heb ik het niet oven responsiveness. Er kunnen vele gevallen zijn waarin de site anders is dan zou moeten. Het kan bijvoorbeeld zijn dat de CDN (content delivery network) bedrijf waar jij jouw website op hebt staan down is en dat jouw site niet meer bereikbaar is. Het kan ook voorkomen dat de gebruiker zijn javascript uit heeft staat waardoor bepaalde functionaliteiten niet meer werken. Zo kunnen er nog wel een aantal scenario’s zijn waarin jij minder controle hebt op jouw website. 
+2. Het is moeilijk te voorspellen hoe de gebruiker uiteindelijk jouw website te zien krijgt en dan heb ik het niet oven responsiveness. Er kunnen vele gevallen zijn waarin de site anders is dan zou moeten. Het kan bijvoorbeeld zijn dat de CDN (content delivery network) bedrijf waar jij jouw website op hebt staan down is en dat jouw site niet meer bereikbaar is. Het kan ook voorkomen dat de gebruiker zijn javascript uit heeft staat waardoor bepaalde functionaliteiten niet meer werken. Zo kunnen er nog wel een aantal scenario’s zijn waarin jij minder controle hebt op jouw website. 
 
-Een derde en grote nadeel van client side is dat het helemaal niet veilig is op het gebied van code geheim houden. In de code van client side kan iedereen altijd jouw code zien als ze in de dev tools gaan kijken. Als jij gebruik maakt van belangrijke api keys dan is het niet heel handig om die in de client te zetten want mensen kunnen die vinden en daar misbruik van maken. Als je veel gaat werken met persoonlijke gegevens is het misschien belangrijk om goed na te denken hoe je deze veilig kan houden en dan is server side toch wel een betere oplossing. 
+3. Een derde en grote nadeel van client side is dat het helemaal niet veilig is op het gebied van code geheim houden. In de code van client side kan iedereen altijd jouw code zien als ze in de dev tools gaan kijken. Als jij gebruik maakt van belangrijke api keys dan is het niet heel handig om die in de client te zetten want mensen kunnen die vinden en daar misbruik van maken. Als je veel gaat werken met persoonlijke gegevens is het misschien belangrijk om goed na te denken hoe je deze veilig kan houden en dan is server side toch wel een betere oplossing. 
 
 ## Server side rendering 
 ### Wat is server side?
@@ -48,20 +48,20 @@ Een server side website is handig als jouw website groot is met veel functionali
 
 ## Wat zijn de voor en nadelen ervan?
 ### Voordelen
-Een van de grote voordelen die ik al een beetje heb benoemt is dat je veel meer controle krijgt over wat de gebruiker te zien krijgt. Hierdoor kan je de gebruikerservaring zo goed mogelijk optimaliseren. Hierdoor zullen bezoekers ook sneller terug komen. En als jij jouw website “goed” hebt gemaakt is het voor de tweede keer nog fijner om terug te komen. 
+1. Een van de grote voordelen die ik al een beetje heb benoemt is dat je veel meer controle krijgt over wat de gebruiker te zien krijgt. Hierdoor kan je de gebruikerservaring zo goed mogelijk optimaliseren. Hierdoor zullen bezoekers ook sneller terug komen. En als jij jouw website “goed” hebt gemaakt is het voor de tweede keer nog fijner om terug te komen. 
 
-Het fijne van server side is dat je een database tot je beschikking kan hebben. Op deze manier kan je gegevens of settings van gebruikers “onthouden”. Als diezelfde gebruiker de volgende keer weer terugkomt staat alles zoals hij het heeft ingesteld. Dit maakt de gebruikerservaring ook weer een stukje beter. 
+2. Het fijne van server side is dat je een database tot je beschikking kan hebben. Op deze manier kan je gegevens of settings van gebruikers “onthouden”. Als diezelfde gebruiker de volgende keer weer terugkomt staat alles zoals hij het heeft ingesteld. Dit maakt de gebruikerservaring ook weer een stukje beter. 
 
-Nog een groot voordeel van server side is dat gebruikers niet in de code kunnen kijken want jouw code staat op de server en niet op een device van de gebruiker. Zo kan jij de code, informatie en eventuele keys veilig bewaren. 
+3. Nog een groot voordeel van server side is dat gebruikers niet in de code kunnen kijken want jouw code staat op de server en niet op een device van de gebruiker. Zo kan jij de code, informatie en eventuele keys veilig bewaren. 
 
-Wat ook een voordeel is aan server side rendering is dat als jij een link deelt van jouw website op social media, dat er dan een preview komt te staan van jouw site. Dit is misschien niet een heel groot voordeel maar op deze manier zijn mensen wel geneigd sneller te klikken want ze zien dat het een “veilige” website is. Ook zien ze een stukje content al voordat ze op de site zijn wat fijn is voor potentiële bezoeker. 
+4. Wat ook een voordeel is aan server side rendering is dat als jij een link deelt van jouw website op social media, dat er dan een preview komt te staan van jouw site. Dit is misschien niet een heel groot voordeel maar op deze manier zijn mensen wel geneigd sneller te klikken want ze zien dat het een “veilige” website is. Ook zien ze een stukje content al voordat ze op de site zijn wat fijn is voor potentiële bezoeker. 
 
 ### Nadelen
-Ondanks dat je de meeste problemen wel hebt getackeld om server side te gebruiken kan het altijd nog voorkomen dat jouw hosting provider niet goed is waardoor de kwaliteit van jouw website naar beneden gaat. Je moet goed nadenken over welke provider je wilt kiezen vooral als je werkt met gevoelige informatie van gebruikers. 
+1. Ondanks dat je de meeste problemen wel hebt getackeld om server side te gebruiken kan het altijd nog voorkomen dat jouw hosting provider niet goed is waardoor de kwaliteit van jouw website naar beneden gaat. Je moet goed nadenken over welke provider je wilt kiezen vooral als je werkt met gevoelige informatie van gebruikers. 
 
-Om dynamische content te laten zien moet je daarvoor wel de pagina refreshen. Dit kan misschien niet helemaal de manier zijn van hoe jij je website wilt maken. Ik las dat je dit probleem kan oplossen door ajax te gebruiken alleen ik weet niet hoe dat werkt. 
+2. Om dynamische content te laten zien moet je daarvoor wel de pagina refreshen. Dit kan misschien niet helemaal de manier zijn van hoe jij je website wilt maken. Ik las dat je dit probleem kan oplossen door ajax te gebruiken alleen ik weet niet hoe dat werkt. 
 
-Als je een website hebt die server side is moet je er niet gelijk vanuit gaan dat is nu veel beter is dan client side. Daarvoor moet je nog je critical rendering path optimaliseren en je afvragen of je time to first byte snel genoeg is. Bij server side rendering komt er veel bij kijken als jij je website wilt optimaliseren, en dat wil je. Dit is niet perse goed of slecht maar je moet er wel rekening mee houden. Want dit kan veel tijd kosten. Daarom zet ik het wel bij de cons. 
+3. Als je een website hebt die server side is moet je er niet gelijk vanuit gaan dat is nu veel beter is dan client side. Daarvoor moet je nog je critical rendering path optimaliseren en je afvragen of je time to first byte snel genoeg is. Bij server side rendering komt er veel bij kijken als jij je website wilt optimaliseren, en dat wil je. Dit is niet perse goed of slecht maar je moet er wel rekening mee houden. Want dit kan veel tijd kosten. Daarom zet ik het wel bij de cons. 
 
 ### Server side en client side naast elkaar
 Als je deze principes nog best vaag vind dan kan je naar deze twee plaatjes kijken. Het laat zien hoe jouw website stap voor stap voor de gebruiker word geladen. Als je deze twee met elkaar vergelijkt zie je waar en wanneer de verschillen liggen. Dit heeft mij ook heel erg geholpen.
@@ -71,6 +71,8 @@ Als je deze principes nog best vaag vind dan kan je naar deze twee plaatjes kijk
 ![1_MQzcTaB8X3PvfO0esEmrOQ](https://user-images.githubusercontent.com/45541885/79070374-b97bd480-7cd5-11ea-84ba-9c797695b0e9.png)
 
 > Bron: https://blog.solutelabs.com/client-side-vs-server-side-rendering-what-to-choose-when-dd1620fb2808
+
+Uiteraard zijn er nog veel meer voor en nadelen voor beide partijen. Ik heb alleen de punten eruit gepakt die ik veel tegenkwam in artikelen, die we hebben gesproken in de lessen en die ik zelf ben tegengekomen (of heb ervaren). 
 
 ### Bronnen
 - https://www.c-sharpcorner.com/UploadFile/2072a9/client-side-vs-server-side-programming-languages/
