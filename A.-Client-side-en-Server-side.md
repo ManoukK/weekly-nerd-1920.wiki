@@ -15,12 +15,6 @@ Client side heet zo omdat javascript op het device van de gebruiker runt. Daarom
 
 Html, css en javascript zijn talen die veel gebruikt worden voor client side websites. Daarnaast kan je ook gebruik maken van jQuery, AJAX en VBScript. Hier heb ik alleen geen tot weinig ervaring mee. 
 
-Ik vond dit schema van dit medium artikel. Hierin zie je duidelijk welke stappen er worden ondernomen als iemand op een client side website komt.
-
-![1_jtN-us9XXvKkSJImzhzMiA](https://user-images.githubusercontent.com/45541885/79070255-e7144e00-7cd4-11ea-97dd-5827e6f8375c.png)
-
-https://miro.medium.com/max/1680/1*jtN-us9XXvKkSJImzhzMiA.png
-
 ## Wanneer gebruik je client side?
 Als jouw website met een api werkt, is het in vele opzichten niet handig om client side te kiezen. Client side heeft minder kracht op veel data uit een api te halen waardoor de site (of een gedeelte) langzaam werkt. Als jij werkt met frameworks en client side dan zit er vaak geen routing bij. Dit vraagt (weer) om een plugin en hierdoor kan jouw website zwaarder worden en dus ook langzamer. 
 
@@ -69,6 +63,14 @@ Om dynamische content te laten zien moet je daarvoor wel de pagina refreshen. Di
 
 Als je een website hebt die server side is moet je er niet gelijk vanuit gaan dat is nu veel beter is dan client side. Daarvoor moet je nog je critical rendering path optimaliseren en je afvragen of je time to first byte snel genoeg is. Bij server side rendering komt er veel bij kijken als jij je website wilt optimaliseren, en dat wil je. Dit is niet perse goed of slecht maar je moet er wel rekening mee houden. Want dit kan veel tijd kosten. Daarom zet ik het wel bij de cons. 
 
+### Server side en client side naast elkaar
+Als je deze principes nog best vaag vind dan kan je naar deze twee plaatjes kijken. Het laat zien hoe jouw website stap voor stap voor de gebruiker word geladen. Als je deze twee met elkaar vergelijkt zie je waar en wanneer de verschillen liggen. Dit heeft mij ook heel erg geholpen.
+
+![1_jtN-us9XXvKkSJImzhzMiA](https://user-images.githubusercontent.com/45541885/79070255-e7144e00-7cd4-11ea-97dd-5827e6f8375c.png)
+
+![1_MQzcTaB8X3PvfO0esEmrOQ](https://user-images.githubusercontent.com/45541885/79070374-b97bd480-7cd5-11ea-84ba-9c797695b0e9.png)
+
+> Bron: https://blog.solutelabs.com/client-side-vs-server-side-rendering-what-to-choose-when-dd1620fb2808
 
 ### Bronnen
 - https://www.c-sharpcorner.com/UploadFile/2072a9/client-side-vs-server-side-programming-languages/
