@@ -209,7 +209,7 @@ Ga naar je package.json. In scripts heb je als het goed is al en “start” sta
 ```
 npm install npm-run-all --save-dev
 npm install rimraf
-npm install chokidar
+npm install chokidar-cli
 ```
 Dankzij npm-run-all zorgt ervoor dat je in een keer alle builds in je script kan activeren. Rimraf verwijderd, als ik het goed begrijp, de rm -rf in de node_modules map. Zonder rimraf kan je de server niet opstarten en krijg je errors. Chokidar gebruik je om te checken of er veranderingen zijn in de originele files. Als er dus een verandering plaatsvindt kan je een command activeren. 
 
